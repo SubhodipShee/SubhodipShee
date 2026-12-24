@@ -1,6 +1,6 @@
 ### Hi👋, I’m @SUBHODIP SHEE
 
-- 👀 I’m interested in  Web Dev & Blockchian ⛓
+- 👀 I’m interested in Software Dev & Cryptography
 - 💞️ I’m looking to collaborate on "Web Development"
 - 📫 How to reach me ?
 - leave a text on Linkedln : https://www.linkedin.com/in/subhodipshee-env/
